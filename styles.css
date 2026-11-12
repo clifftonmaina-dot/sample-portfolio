@@ -1,0 +1,178 @@
+
+nav{
+    height: 40px;
+    width: 100%;                  /* Changed from 100vw to 100% */
+    max-width: 100%;              /* Prevents horizontal overflow */
+    background-color: red;
+    position: fixed;
+    top: 0;                       /* Good practice for fixed navbars */
+    left: 0;                      /* Ensures it starts from the very left */
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    box-sizing: border-box;       /* Includes padding/borders in width calculation */
+}
+
+nav button{
+    height: 100%;
+    width: 100px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+#about {
+    padding-top: 60px;
+    text-align: center;
+    height: 400px;
+    width: 100vw;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    background-color: black;
+    margin: 0;
+}
+h1{
+    color: white;
+}
+#about p{
+    color: white;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+nav a:hover{
+    height: 35px;
+    width: 35px;
+    background-color: lightblue;
+}
+#projects{
+    background-color: #3c597a;
+    text-align: center;
+    font-size: 20px;
+    height: 1100px;
+    width: 100vw;
+    margin-top: 0;
+    
+}
+#projects h2{
+    font-size: 40px;
+    color: white;
+    display: inline-block;
+    border-bottom: 4px solid #be3144;
+}
+#projects img{
+    height: 350px;
+    width: 350px;
+    display:block;
+    object-fit: cover;
+}
+/* The main card wrapper holding both image and text */
+.project-tile {
+  display: block;
+  width: 250px;                 /* Adjust the overall card width as needed */
+  background-color: #303841;    /* Matches your section background or card theme */
+  text-decoration: none;        /* Removes default link underline */
+  border-radius: 4px;            /* Keeps the image corners neat */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  margin-bottom: 25px;                /* Space between cards */
+}
+
+.project-tile:hover {
+  transform: translateY(-4px);  /* Slight lift effect on hover */
+}
+
+/* The small square image styling */
+.project-tile img {
+  width: 100%;                  /* Fills the card's width */
+  height: 150px;                /* Fixed height to make it a small box */
+  object-fit: cover;            /* Crops nicely without distortion */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: space-evenly;
+}
+
+/* The text sitting directly below the image */
+.project-tile .project-title {
+  display: block;
+  padding: 1.25rem;
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.1rem;
+  background-color: #1a1a1d;    /* Slightly darker contrast background for the title area */
+}
+.projects-container {
+  display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+#contact {
+    background-color: #303841;
+    text-align: center;
+    font-size: 20px;
+    height: auto;
+    width: 100vw;
+    margin-top: 0;
+}
+#contact h2{
+    font-size: 40px;
+    color: white;
+    margin-bottom: 0px;
+}
+#contact p{
+    color: white;
+    margin-top: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.contact{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    margin:auto
+}
+.facebook{
+    margin-right: 20px;
+}
+.github{
+    margin-right: 20px;
+}
+.twitter{
+    margin-right: 20px;
+}
+hr{
+    border: 1px solid red;
+    margin: auto;
+}
+.all{
+    display: block;
+    text-align: center;
+    margin: 50px auto 0;
+    font-size: 20px;
+    color: white;
+    background-color: #be3144;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+.all:hover{
+    background-color: lightblue;
+}
